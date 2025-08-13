@@ -1,0 +1,48 @@
+/* Boeing card page - minimalist */
+:root {
+  --boeing-blue: #0033A1;
+  --light: #ffffff;
+  --text: #1c1c1c;
+}
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; color: var(--text); background:#f5f7fb; }
+.container {
+  max-width: 520px;
+  margin: 32px auto 48px;
+  padding: 20px;
+}
+.card-wrap {
+  background: var(--light);
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0,0,0,.08);
+  overflow: hidden;
+  border: 1px solid rgba(0,0,0,.05);
+}
+.hero {
+  background: var(--boeing-blue);
+  color: var(--light);
+  padding: 18px 20px;
+  font-weight: 700;
+  letter-spacing: .3px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.hero .brand { font-size: 15px; opacity:.95;}
+.hero .logo { font-weight:800; }
+.content { padding: 18px 20px; }
+.content h1 { margin:0 0 4px; font-size: 22px; }
+.content p { margin: 8px 0; line-height: 1.45; }
+.buttons { display:flex; gap:10px; margin-top: 14px; flex-wrap:wrap; }
+.button {
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  padding: 10px 14px; border-radius: 12px; text-decoration:none; font-weight:600;
+  background: var(--boeing-blue); color: var(--light); border: 1px solid #002b83;
+}
+.button.secondary { background:#eef3ff; color:#0a2b6b; border-color:#c9d8ff; }
+.preview {
+  margin: 16px auto 0; background:#fff; border:1px solid #e9eef8; border-radius:14px; overflow:hidden;
+}
+.preview img { display:block; width:100%; height:auto; }
+.footer { text-align:center; color:#6b778c; font-size:12px; margin-top:12px; }
+.note { font-size:12px; color:#6b778c; margin-top:8px; }
